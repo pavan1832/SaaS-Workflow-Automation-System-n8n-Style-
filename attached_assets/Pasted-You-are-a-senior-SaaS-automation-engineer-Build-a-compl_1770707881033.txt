@@ -1,0 +1,90 @@
+You are a senior SaaS automation engineer.
+
+Build a complete “SaaS Workflow Automation System” project that simulates internal operations of an enterprise SaaS company (similar to Certinal / Zycus).
+
+TECH STACK & CONSTRAINTS:
+- Use n8n-style workflow automation logic
+- Use JavaScript (Node.js) for workflow logic
+- Use Google Sheets or Excel as a mock CRM + dashboard
+- Use Gmail / Outlook APIs (or mock email service)
+- Use Webhooks as workflow triggers
+- Include clear modular structure
+- Code must be beginner-friendly, well-commented, and production-style
+- Assume this will be deployed or demonstrated via Replit
+
+SYSTEM REQUIREMENTS:
+
+1. WORKFLOW OVERVIEW
+Trigger:
+- New Lead / Request comes from:
+  a) Webhook endpoint
+  b) Google Sheet row
+  c) Simple HTML form (optional)
+
+Workflow steps:
+1) Validate incoming data (email format, required fields)
+2) Auto-assign owner based on rules (round-robin or region-based)
+3) Create CRM entry (store in Google Sheets / JSON DB)
+4) Generate document (PDF or Google Doc mock)
+5) Send email notification to assigned owner
+6) Update dashboard metrics
+7) Log workflow execution (success/failure, timestamps)
+8) Handle errors with retries and logging
+
+2. FEATURES TO IMPLEMENT
+- Business process mapping (clear workflow explanation)
+- Automated approval logic (if deal value > X, require approval)
+- SLA tracking (timestamp difference + breach flag)
+- Error handling and retry mechanism
+- Audit logs (JSON or Sheet-based)
+- Dashboard metrics:
+  - Total requests
+  - Successful automations
+  - Failed automations
+  - Average processing time
+- Optional: AI summary using prompt-based logic (mock LLM response allowed)
+
+3. FILE STRUCTURE
+Generate a clean project structure like:
+/
+├── src/
+│   ├── webhook.js
+│   ├── validator.js
+│   ├── assigner.js
+│   ├── crm.js
+│   ├── notifier.js
+│   ├── dashboard.js
+│   ├── logger.js
+│   └── workflow.js
+├── dashboards/
+│   └── metrics.xlsx (or sheets config)
+├── docs/
+│   ├── process-flow.md
+│   └── architecture.md
+├── README.md
+
+4. DOCUMENTATION
+- README must include:
+  - Project overview
+  - Architecture diagram (ASCII acceptable)
+  - Workflow explanation
+  - Tools used
+  - Business impact
+- Process documentation explaining each automation step
+- Clear comments explaining how this simulates real SaaS operations
+
+5. OUTPUT EXPECTATION
+- Generate all source files
+- Provide sample webhook payload
+- Provide sample dashboard data
+- Ensure project can be explained easily in interviews
+- Focus on automation, not UI polish
+
+IMPORTANT:
+This project must be suitable for:
+- Workflow Automation Analyst Intern
+- SaaS Operations & Automation roles
+- Low-code / no-code automation interviews
+
+Do NOT build a generic CRUD app.
+Focus on automation, workflows, data integrity, and reporting.
